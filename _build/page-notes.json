@@ -62,5 +62,289 @@
     "Para familias, el organizador colgante del respaldo deja libre el suelo del maletero para el carrito o las maletas."
    ]
   }
+ ],
+ "/guias/camaras-de-conduccion-dash-cams.html": [
+  {
+   "h": "¿Es legal llevar una dash cam en España?",
+   "p": [
+    "Sí. Llevar una cámara grabando la carretera para tener una prueba en caso de accidente está permitido. La Agencia Española de Protección de Datos lo considera un uso personal mientras las imágenes se queden en tu tarjeta y solo las entregues a tu seguro, a la policía o a un juzgado si hay un incidente.",
+    "Lo que da problemas es <strong>publicar</strong> los vídeos en redes con matrículas o caras reconocibles: ahí ya no es uso personal y entra la normativa de protección de datos. Si quieres compartir un clip, pixela antes matrículas y personas."
+   ],
+   "ul": [
+    "Colócala detrás del retrovisor: no puede reducir tu campo de visión (lo revisa la ITV y lo puede sancionar un agente).",
+    "No la manejes con el coche en marcha: tocar la pantalla mientras conduces cuenta como distracción, igual que el móvil.",
+    "Ajusta fecha y hora al instalarla y después de cada cambio de horario: un vídeo con la hora mal pierde valor como prueba."
+   ]
+  },
+  {
+   "h": "El calor del parabrisas: el enemigo número uno",
+   "p": [
+    "Con el coche al sol en julio, la zona del parabrisas supera con facilidad los 70 °C. Las dash cams con <strong>supercondensador</strong> en lugar de batería de litio aguantan ese calor mucho mejor y no se hinchan; si vives en el sur o aparcas en la calle, merece la pena pagar un poco más por ese detalle.",
+    "Usa también una tarjeta microSD de tipo \"High Endurance\" de 64 o 128 GB (entre 10 y 25 €): las normales fallan antes por las escrituras continuas y el calor, y casi siempre te enteras el día que necesitas el vídeo. Formatéala desde la propia cámara una vez al mes."
+   ]
+  }
+ ],
+ "/guias/organizadores-de-maletero.html": [
+  {
+   "h": "Por qué la carga suelta es un riesgo real",
+   "p": [
+    "En un frenazo fuerte o un choque, un objeto suelto en el maletero se comporta como si pesara decenas de veces más: una garrafa de 5 litros o una caja de herramientas pueden atravesar el respaldo trasero. Por eso el Reglamento General de Circulación obliga a que la carga vaya bien sujeta, y llevarla suelta puede acabar en multa.",
+    "Un organizador con correas a los anclajes del maletero (los ganchos metálicos de las esquinas) reduce mucho ese riesgo frente a uno que solo se apoya en una base antideslizante. Lo pesado, siempre abajo y pegado al respaldo de los asientos traseros."
+   ]
+  },
+  {
+   "h": "Mide antes de comprar (y no solo la base)",
+   "ul": [
+    "<strong>Anchura entre pasos de rueda:</strong> es la medida que manda. En un utilitario suele quedar entre 90 y 100 cm; en un SUV compacto, algo más de 100 cm.",
+    "<strong>Altura hasta la bandeja:</strong> si el organizador es más alto que la bandeja trasera, no podrás cerrarla.",
+    "<strong>Doble fondo:</strong> en muchos coches el suelo del maletero se puede bajar; ahí cabe un organizador más alto sin perder la bandeja.",
+    "<strong>Rueda de repuesto o kit antipinchazos:</strong> deja libre el acceso al hueco del suelo o tendrás que vaciarlo todo en el arcén."
+   ]
+  }
+ ],
+ "/guias/cargadores-de-coche-usb.html": [
+  {
+   "h": "Qué protocolo usa tu móvil (y por qué importa más que los vatios)",
+   "ul": [
+    "<strong>iPhone:</strong> carga rápida por USB-C Power Delivery; por encima de unos 20–30 W no gana nada.",
+    "<strong>Samsung Galaxy:</strong> la \"Super Fast Charging\" necesita PD con <strong>PPS</strong>. Sin PPS, un cargador de 65 W le da la misma velocidad que uno de 15 W.",
+    "<strong>Xiaomi, OnePlus, Oppo:</strong> sus cargas de 67 W o más usan protocolos propios. Con un cargador genérico cargan rápido, pero no a la velocidad máxima anunciada.",
+    "<strong>Portátil por USB-C:</strong> busca un puerto de 65 W y un cable USB-C con chip (e-marker) de 5 A si vas a pasar de 60 W."
+   ]
+  },
+  {
+   "h": "La toma de mechero: lo que no te dicen",
+   "p": [
+    "La toma de 12 V de casi todos los coches está protegida por un fusible de 10 a 15 A, así que admite de sobra un cargador de 100 W. Lo que sí varía es si <strong>sigue dando corriente con el coche apagado</strong>: en algunos modelos la toma está siempre activa y un cargador con LED o un móvil enchufado toda la noche van vaciando la batería poco a poco.",
+    "Compruébalo una vez: deja el cargador puesto, apaga el coche y mira si la luz del cargador se apaga. Si sigue encendida, desenchúfalo al aparcar varios días seguidos."
+   ]
+  }
+ ],
+ "/guias/fundas-y-protectores-de-asiento.html": [
+  {
+   "h": "Antes de comprar: cuatro cosas de tu coche que debes mirar",
+   "ul": [
+    "<strong>Etiqueta \"Airbag\" en el lateral del asiento:</strong> si la tienes, la funda debe tener costura de rotura en ese lado. Si no lo indica claramente, no la pongas en esos asientos.",
+    "<strong>Anclajes ISOFIX:</strong> si llevas silla infantil, la funda trasera necesita aberturas para llegar a los anclajes sin quitarla.",
+    "<strong>Asientos calefactados o ventilados:</strong> una funda gruesa de neopreno o polipiel aísla el calor y anula la ventilación. Busca fundas finas y transpirables.",
+    "<strong>Respaldo trasero abatible 60/40:</strong> el juego trasero tiene que venir partido igual, o no podrás abatir solo una parte."
+   ]
+  },
+  {
+   "h": "Para perros, niños o trabajo: qué cambia",
+   "p": [
+    "Para <strong>perros</strong> funciona mejor una funda tipo hamaca que cubra el suelo y el respaldo trasero que una funda ajustada por asiento: recoge el pelo y evita que el animal caiga al hueco de los pies en un frenazo. Que sea impermeable y lavable a 30 °C.",
+    "Con <strong>niños</strong> en silla, un protector rígido bajo la silla evita las marcas permanentes en la tapicería; las fundas sueltas, en cambio, pueden dejar que la silla se mueva. Para <strong>uso profesional</strong> (furgonetas, obra), la polipiel aguanta mejor el roce que la tela y se limpia con un paño."
+   ]
+  }
+ ],
+ "/guias/aspiradores-portatiles-para-coche.html": [
+  {
+   "h": "Arena de playa, pelo y migas: qué funciona con cada cosa",
+   "p": [
+    "La <strong>arena de playa</strong> es lo más difícil: se clava en la moqueta y no sale solo con succión. Funciona mejor un cepillo de cerdas duras para soltarla primero y después la boquilla estrecha. Los aspiradores con mucha succión anunciada pero boquilla ancha apenas la levantan.",
+    "Para el <strong>pelo de perro</strong>, más que la potencia importa un accesorio de goma o cepillo motorizado; para <strong>migas y polvo</strong> de uso diario basta cualquier modelo sencillo. Ningún aspirador de este tipo está pensado para líquidos salvo que lo indique expresamente (\"wet & dry\")."
+   ]
+  },
+  {
+   "h": "Cable al mechero o batería: la decisión práctica",
+   "p": [
+    "Los de <strong>cable a 12 V</strong> no se quedan sin batería a mitad de coche y suelen ser más baratos, pero necesitas el motor en marcha o contacto puesto, y el cable de 4–5 m a veces no llega al maletero de un SUV.",
+    "Los de <strong>batería</strong> dan entre 10 y 25 minutos reales en modo normal; en modo máximo, la mitad. Si la limpieza completa del coche te lleva 20 minutos, elige uno con batería cambiable o asume que tendrás que hacerlo en dos tandas. No los dejes en el coche en verano: el calor estropea la batería."
+   ]
+  }
+ ],
+ "/guias/soportes-de-movil-para-coche.html": [
+  {
+   "h": "Lo que dice la norma sobre el móvil en el coche",
+   "p": [
+    "Conducir con el móvil en la mano supone 200 € de multa y 6 puntos. Llevarlo en un soporte y usarlo como navegador está permitido, siempre que no lo manipules mientras conduces: programa la ruta antes de arrancar y, si necesitas cambiarla, para o usa los comandos de voz.",
+    "El soporte tampoco puede tapar tu visión de la carretera ni quedar en la zona donde se despliega el airbag (en el centro del volante y, en muchos coches, en el salpicadero frente al copiloto)."
+   ]
+  },
+  {
+   "h": "Verano, invierno y rejillas: el detalle que nadie mira",
+   "p": [
+    "En una rejilla de ventilación el móvil recibe directamente el aire de la climatización. Con la calefacción puesta en invierno, el móvil se calienta, baja el brillo y frena la carga si además lo estás cargando. En verano, con el aire frío, ese mismo sitio es el mejor del coche.",
+    "En el salpicadero ocurre lo contrario: al sol en agosto, el móvil se recalienta y puede apagarse a mitad de ruta. Si viajas mucho en verano, mejor rejilla; si conduces sobre todo en invierno, mejor salpicadero o parabrisas con ventosa."
+   ]
+  }
+ ],
+ "/guias/purificadores-y-ambientadores-de-coche.html": [
+  {
+   "h": "Antes de comprar nada: revisa el filtro de habitáculo",
+   "p": [
+    "Gran parte del mal olor de un coche viene del <strong>filtro de habitáculo</strong> (también llamado filtro antipolen), que se cambia cada 15.000 km o una vez al año y cuesta entre 10 y 30 €. Si huele a humedad al encender el aire acondicionado, el problema suele estar ahí o en el evaporador del aire, no en el ambiente.",
+    "Cambiar el filtro (los de carbón activo retienen además olores) y pasar un spray limpiador por las rejillas del aire resuelve más casos que cualquier ambientador. Después, el ambientador o el purificador sirven para mantener."
+   ]
+  },
+  {
+   "h": "Cómo usar un generador de ozono sin riesgos",
+   "ul": [
+    "Solo con el coche <strong>vacío</strong>: ni personas ni mascotas dentro durante el tratamiento.",
+    "Ventanillas cerradas mientras funciona y después ventila con todas las puertas abiertas al menos 30 minutos.",
+    "Retira antes el origen del olor (restos de comida, alfombrillas mojadas): el ozono no limpia la suciedad.",
+    "No lo uses a diario: una o dos sesiones bastan. Un uso continuado reseca gomas y plásticos del interior."
+   ]
+  }
+ ],
+ "/guias/cables-y-arrancadores-de-bateria.html": [
+  {
+   "h": "Señales de que la batería se está muriendo",
+   "p": [
+    "En España las baterías de coche suelen durar entre 4 y 5 años, y lo que más las desgasta no es el frío, sino el <strong>calor del verano</strong>: el fallo se nota después, en la primera mañana fría de otoño.",
+    "Avisos típicos: el motor gira despacio al arrancar, las luces bajan de intensidad al dar el contacto o el start-stop deja de funcionar (el coche lo desactiva cuando la batería está débil). Si tu coche tiene start-stop, su batería es AGM o EFB: el arrancador sirve igual, pero para cargarla usa un cargador compatible con esas baterías."
+   ]
+  },
+  {
+   "h": "Dónde guardar el arrancador (y cada cuánto cargarlo)",
+   "p": [
+    "Un arrancador de litio en la guantera en pleno agosto puede superar los 60 °C, el límite que fijan muchos fabricantes. Mejor en el maletero, dentro de su funda y lejos del sol, o en casa si solo lo usas en invierno.",
+    "Recárgalo cada 3 meses aunque no lo hayas usado y siempre después de un arranque. Si optas por <strong>cables de pinza</strong>, que sean de al menos 16 mm² de sección (25–35 mm² para diésel grandes) y de unos 3 m: los baratos de 6–10 mm² se calientan y no arrancan un motor frío."
+   ]
+  }
+ ],
+ "/guias/alfombrillas-y-protectores-de-suelo-para-coche.html": [
+  {
+   "h": "La alfombrilla del conductor y los pedales",
+   "p": [
+    "Una alfombrilla que se desliza hacia delante puede quedar debajo del freno o del embrague. Es una causa real de accidentes, y la razón por la que casi todos los coches traen <strong>enganches</strong> en el suelo del conductor.",
+    "Aprovecha esos enganches: si compras alfombrillas universales, busca modelos con agujeros o clips compatibles, o compra aparte los clips para tu marca. Nunca pongas una alfombrilla nueva encima de la original: dos capas juntas se mueven mucho más."
+   ]
+  },
+  {
+   "h": "Lluvia, nieve y verano: qué material conviene",
+   "p": [
+    "Si vives en el norte, vas a la nieve o llevas a menudo calzado mojado o con barro, las <strong>bandejas de goma con borde alto</strong> retienen el agua y evitan que la moqueta original se pudra y huela a humedad.",
+    "En climas calurosos, las de goma baratas de PVC pueden oler a plástico en verano; las de TPE o caucho de mejor calidad apenas huelen. Las de moqueta son más silenciosas y cómodas, pero tardan días en secarse si se mojan."
+   ]
+  }
+ ],
+ "/guias/luces-y-accesorios-de-emergencia-para-coche.html": [
+  {
+   "h": "Qué hacer si te quedas parado en una autovía",
+   "ul": [
+    "Enciende las luces de emergencia y, si puedes, saca el coche del carril hacia el arcén o la zona más segura.",
+    "Ponte el chaleco reflectante <strong>antes</strong> de salir del coche.",
+    "Coloca la baliza V16 en el techo desde dentro, sacando solo el brazo por la ventanilla.",
+    "Sal por el lado contrario al tráfico y espera detrás del guardarraíl o fuera de la calzada, nunca entre el coche y los vehículos que pasan.",
+    "Llama a tu asistencia en carretera o al 112 si hay heridos o peligro."
+   ]
+  },
+  {
+   "h": "Dónde llevar cada cosa y cómo mantenerla",
+   "p": [
+    "La baliza y el chaleco tienen que estar <strong>al alcance del conductor sin salir del coche</strong>: guantera, bolsillo de la puerta o bajo el asiento. En el maletero no sirven, porque para llegar a ellos tienes que bajarte en plena calzada.",
+    "Revisa la baliza cada seis meses: el calor de la guantera agota antes las pilas, y una baliza sin batería no cumple su función. Comprueba también la fecha de caducidad del botiquín si llevas un kit completo; las gasas y vendas no duran para siempre."
+   ]
+  }
+ ],
+ "/mejores/cargadores-de-coche-usb.html": [
+  {
+   "h": "Qué cargador de esta lista según tu caso",
+   "ul": [
+    "<strong>Solo tu móvil, trayectos cortos:</strong> uno compacto con un puerto USB-C de 20–30 W. Más potencia no se nota.",
+    "<strong>Dos móviles o pasajeros detrás:</strong> dos puertos USB-C, mirando cuántos vatios da cada uno <strong>cuando se usan a la vez</strong>.",
+    "<strong>Portátil o tablet en viajes de trabajo:</strong> un modelo con un puerto de 65 W o más y su cable USB-C de 5 A.",
+    "<strong>Coches antiguos con toma floja:</strong> los de cuerpo largo encajan más firmes y no se desconectan con los baches."
+   ]
+  },
+  {
+   "h": "Trampas habituales en las fichas",
+   "p": [
+    "Un \"120 W\" en el título suele ser la suma de todos los puertos, no lo que recibe tu móvil. Busca en la ficha la potencia por puerto y la tabla de reparto cuando cargas dos dispositivos.",
+    "Desconfía de cargadores sin marca que anuncian potencias muy altas en un cuerpo minúsculo: el calor dentro de la toma del mechero es su punto débil. Que indique protección contra sobrecalentamiento y cortocircuito, y el marcado CE."
+   ]
+  }
+ ],
+ "/mejores/fundas-y-protectores-de-asiento.html": [
+  {
+   "h": "Qué tipo de funda elegir de este ranking",
+   "ul": [
+    "<strong>Proteger la tapicería de un coche nuevo:</strong> funda a medida o semimedida, aunque cueste más; las universales hacen arrugas y se mueven.",
+    "<strong>Perro en el asiento trasero:</strong> funda tipo hamaca impermeable, no fundas individuales.",
+    "<strong>Niños con silla:</strong> protector rígido antideslizante bajo la silla, con huecos para el ISOFIX.",
+    "<strong>Furgoneta o uso profesional:</strong> polipiel o tejido técnico resistente, fácil de limpiar con un paño."
+   ]
+  },
+  {
+   "h": "Lo que no dicen las fotos de producto",
+   "p": [
+    "Las fotos de las fundas universales casi siempre están hechas en un asiento que encaja perfecto. En la realidad, el ajuste depende de la forma de tus reposacabezas y del lateral del asiento: revisa las fotos de compradores con un coche parecido al tuyo.",
+    "Fíjate también en si el juego incluye los <strong>ganchos o tubos</strong> que se meten entre respaldo y asiento: sin ellos, la funda se sube y se arruga a los pocos días."
+   ]
+  }
+ ],
+ "/mejores/aspiradores-portatiles-para-coche.html": [
+  {
+   "h": "Qué aspirador elegir según cómo ensucias el coche",
+   "ul": [
+    "<strong>Migas y polvo, limpieza semanal rápida:</strong> uno de batería ligero; con 10–15 minutos te sobra.",
+    "<strong>Perro que viaja a menudo:</strong> potencia sostenida alta y accesorio de cepillo de goma o motorizado.",
+    "<strong>Coche grande o furgoneta, limpieza a fondo:</strong> de cable a 12 V, para no quedarte sin batería a la mitad.",
+    "<strong>Para casa y coche:</strong> un modelo de mano con base de carga en casa y accesorios largos para el coche."
+   ]
+  },
+  {
+   "h": "Los Pa de la ficha y la realidad",
+   "p": [
+    "En aspiradores pequeños, las cifras de 15.000 o 20.000 Pa son difíciles de comparar: cada marca mide de una forma y suele ser un pico momentáneo. Es más útil fijarse en los vatios del motor, el tipo de motor (sin escobillas dura más) y la autonomía <strong>en el modo que de verdad vas a usar</strong>.",
+    "Mira también el tamaño del depósito: si es muy pequeño, con arena o pelo tendrás que vaciarlo varias veces en una sola limpieza."
+   ]
+  }
+ ],
+ "/mejores/soportes-de-movil-para-coche.html": [
+  {
+   "h": "Qué soporte elegir de esta lista",
+   "ul": [
+    "<strong>iPhone con MagSafe:</strong> un soporte magnético compatible MagSafe, con carga inalámbrica si lo usas como navegador horas seguidas.",
+    "<strong>Móvil grande y pesado o funda gruesa:</strong> mejor pinza que imán.",
+    "<strong>Rejillas redondas o muy finas:</strong> busca un clip de rejilla con gancho, no de pinza simple, o pasa a salpicadero.",
+    "<strong>Coche de alquiler o compartido:</strong> uno de rejilla que se quita en segundos y no deja marcas."
+   ]
+  },
+  {
+   "h": "El fallo más común: la ventosa en verano",
+   "p": [
+    "Muchas reseñas negativas de soportes de ventosa se repiten: \"se cae con el calor\". Al sol, el plástico del salpicadero se dilata y la ventosa pierde vacío. Los modelos con <strong>gel adhesivo lavable</strong> en la ventosa aguantan mejor; si se ensucia, se lava con agua y recupera el agarre.",
+    "En salpicaderos con mucha textura, usa el disco adhesivo que suelen incluir: la ventosa se pega al disco liso y no al plástico rugoso."
+   ]
+  }
+ ],
+ "/mejores/cables-y-arrancadores-de-bateria.html": [
+  {
+   "h": "Qué arrancador elegir según tu coche",
+   "ul": [
+    "<strong>Gasolina de hasta 2.0 L:</strong> cualquier arrancador de gama media de este ranking es suficiente.",
+    "<strong>Diésel o gasolina grande:</strong> busca que el fabricante indique compatibilidad con diésel de la cilindrada de tu motor, no solo los amperios de pico.",
+    "<strong>Coche que se usa poco (segunda residencia, coche de fin de semana):</strong> un arrancador con función de power bank y buena retención de carga.",
+    "<strong>Varios coches o furgoneta:</strong> uno con pinzas robustas y cable algo más largo."
+   ]
+  },
+  {
+   "h": "Los amperios de pico confunden",
+   "p": [
+    "El número grande de la caja (2.000 A, 3.000 A) es un <strong>pico</strong> de milisegundos que casi ninguna marca mide igual. Es más útil la tabla de cilindradas compatibles que publica cada fabricante, separando gasolina y diésel.",
+    "Un detalle que salva más de un arranque: que tenga <strong>modo boost o arranque forzado</strong> para baterías completamente descargadas, que las pinzas inteligentes no detectan."
+   ]
+  }
+ ],
+ "/mejores/alfombrillas-y-protectores-de-suelo-para-coche.html": [
+  {
+   "h": "Qué alfombrillas elegir de este ranking",
+   "ul": [
+    "<strong>Coche nuevo que quieres conservar:</strong> a medida de tu modelo, de goma o TPE con borde alto.",
+    "<strong>Coche antiguo o de trabajo:</strong> universales recortables de goma: baratas y fáciles de cambiar.",
+    "<strong>Quieres silencio y confort:</strong> de moqueta a medida, con talonera reforzada para el conductor.",
+    "<strong>Maletero con perro o compras:</strong> añade una bandeja de maletero con borde; protege más que cualquier alfombrilla."
+   ]
+  },
+  {
+   "h": "Cómo saber si son de verdad \"a medida\"",
+   "p": [
+    "Muchas fichas dicen \"para tu coche\" pero son universales con un corte genérico. Las a medida reales piden <strong>marca, modelo, año y tipo de carrocería</strong> y suelen indicar los enganches del suelo de tu marca.",
+    "Si la ficha no te pide esos datos o la compatibilidad es una lista enorme de coches distintos, trátalas como universales."
+   ]
+  }
  ]
 }
