@@ -213,6 +213,7 @@ console.log(`Generadas ${pages.length} páginas.`);
   // páginas retiradas directas a su destino final (sin cadenas) y luego el resto 1:1.
   const legacy = (SITE.legacyHosts || []).flatMap((value) => [
     ...pageRedirects.map((r) => ({ source: r.source, has: [{ type: "host", value }], destination: SITE.domain + r.destination, statusCode: 301 })),
+    { source: "/", has: [{ type: "host", value }], destination: SITE.domain + "/", statusCode: 301 },
     { source: "/(.*)", has: [{ type: "host", value }], destination: SITE.domain + "/$1", statusCode: 301 },
   ]);
   vj.redirects = [

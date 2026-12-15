@@ -1898,6 +1898,17 @@
       "statusCode": 301
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "coche-listo.vercel.app"
+        }
+      ],
+      "destination": "https://cochelisto.es/",
+      "statusCode": 301
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
