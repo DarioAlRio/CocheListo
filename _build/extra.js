@@ -624,6 +624,17 @@ module.exports = {
     "Detrás del retrovisor interior, sin tapar el campo de visión. Manipularla mientras conduces puede sancionarse igual que usar el móvil.",
     "<h2>Qué funciones buscar</h2>",
     "Resolución 2K o superior para leer matrículas, grabación en bucle, sensor G que bloquea el vídeo al detectar un golpe y, si aparcas en la calle, modo aparcamiento. Las de doble cámara graban también la luna trasera.",
+    "<h2>Protección de datos: dónde está el límite</h2>",
+    "La Agencia Española de Protección de Datos distingue entre grabar y difundir. Tener la cámara grabando mientras conduces y guardar el vídeo de un incidente concreto para defenderte encaja en un uso personal. Lo problemático es crear un archivo de grabaciones de la vía pública o compartirlas: subir un vídeo a redes con caras o matrículas reconocibles puede acabar en una reclamación.",
+    "Si quieres compartir un vídeo de un mal adelantamiento, pixela antes las matrículas y las caras. Muchas apps de dash cam ya incluyen esa opción.",
+    "<h2>¿Sirve el vídeo como prueba en un accidente?</h2>",
+    "Sí, se puede aportar. Las aseguradoras lo usan a menudo para aclarar quién tuvo la culpa y los juzgados lo valoran junto al resto de pruebas, aunque no tiene un valor automático: decide el juez. Para que ayude, guarda el archivo original sin editar, anota fecha y hora y cópialo al móvil o al ordenador cuanto antes, porque la grabación en bucle lo sobrescribe.",
+    "Revisa que la fecha y la hora de la cámara estén bien configuradas: un vídeo con la fecha equivocada pierde mucha credibilidad.",
+    "<h2>Multas: lo que sí te pueden sancionar</h2>",
+    "No hay multa por llevar la cámara. Lo que sí se sanciona es una colocación que reduzca la visibilidad del conductor o manipular la pantalla mientras conduces. Instálala antes de arrancar, con el cable pasado por el borde del techo, y no la toques en marcha.",
+    "<h2>Si viajas fuera de España</h2>",
+    "La norma cambia de un país a otro y en algunos, como Portugal o Austria, su uso está muy restringido. Antes de un viaje por carretera, consulta las normas del país de destino o desconecta la cámara al cruzar la frontera.",
+    "Si dudas entre modelos, la <a href=\"/guias/camaras-de-conduccion-dash-cams.html\">guía para elegir dash cam</a> explica resolución, sensor y modo aparcamiento.",
     "Modelos concretos ordenados por valoración en el <a href=\"/mejores/camaras-de-conduccion-dash-cams.html\">ranking de dash cams 2026</a> y los más económicos en <a href=\"/mejores/camaras-de-conduccion-dash-cams-baratos.html\">dash cams baratas</a>."
    ]
   }

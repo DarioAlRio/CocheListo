@@ -750,6 +750,13 @@
     <image:image><image:loc>https://cochelisto.es/assets/img/blog/que-comprar-primero-para-un-coche-de-segunda-mano.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://cochelisto.es/blog/dash-cam-es-legal-en-espana.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://cochelisto.es/assets/img/guias/camaras-de-conduccion-dash-cams.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://cochelisto.es/sobre-nosotros/</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
