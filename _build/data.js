@@ -214,7 +214,7 @@ const GUIDES = [
     img: "/assets/img/guias/organizadores-de-maletero.webp",
     title: "Cómo elegir un organizador de maletero",
     dek: "Capacidad, materiales y sujeción: lo que diferencia una caja plegable que dura años de una que se deforma al primer viaje.",
-    updated: "2026-09-16",
+    updated: "2026-12-17",
     intro: [
       "Un maletero sin organizador acaba siendo un cajón de sastre: la compra rueda, las herramientas se mezclan con lo que llevas para el gimnasio y cualquier frenazo brusco convierte el maletero en un puzle. Un organizador plegable resuelve esto sin gastar mucho ni ocupar espacio cuando no lo usas, pero no todos aguantan igual de bien el peso ni el uso diario.",
       "Esta guía compara los criterios que importan al elegir uno: capacidad real, materiales, base y sistema de sujeción, sin recomendar una marca por encima de otra fuera de los productos concretos de la sección final.",
@@ -246,6 +246,19 @@ const GUIDES = [
         body: [
           "Los bolsillos laterales, la tapa superior y los compartimentos aislados (para llevar la compra de la nevera separada del resto) son extras que marcan la diferencia en el uso diario más que la capacidad total anunciada. Un organizador con tapa protege también el contenido de la vista desde fuera del coche, algo a tener en cuenta si aparcas en la calle.",
           "Para furgonetas o coches con maletero muy grande, los organizadores XXL (80-90 litros o más) con base reforzada compensan frente a comprar dos organizadores medianos, sobre todo si necesitas transportar objetos largos o pesados de una vez.",
+        ],
+      },
+      {
+        heading: "Mide antes de comprar",
+        body: [
+          "El dato que más devoluciones provoca es el tamaño. Mide el ancho útil entre los pasos de rueda, que es la parte más estrecha del maletero, y el fondo hasta el respaldo. Un organizador de 60 cm de largo cabe en casi cualquier utilitario; en coches pequeños, uno de dos compartimentos suele encajar mejor que uno de tres. Comprueba también la altura si tienes bandeja: algunos organizadores altos impiden bajarla.",
+        ],
+      },
+      {
+        heading: "Cómo colocar la carga para que no se mueva",
+        body: [
+          "Lo pesado va abajo y pegado al respaldo de los asientos traseros, nunca suelto encima de otras cosas. En un frenazo fuerte, cualquier objeto suelto sale despedido hacia delante con una fuerza muchas veces superior a su peso, y el respaldo es lo único que lo frena.",
+          "Usa las argollas de anclaje del suelo del maletero: casi todos los coches las tienen en las esquinas. Una correa de carga o las cintas del propio organizador enganchadas ahí lo dejan fijo, cosa que el velcro solo no consigue con el organizador lleno. Y deja a mano, fuera del organizador grande, lo que puedas necesitar con prisa: chaleco, baliza y cables de batería.",
         ],
       },
     ],
@@ -990,7 +1003,7 @@ const GUIDES = [
     img: "/assets/img/guias/soportes-de-movil-para-coche.webp",
     title: "Cómo elegir un soporte de móvil para el coche",
     dek: "Sujeción, tipo de anclaje y compatibilidad MagSafe: lo que evita que el móvil se caiga justo en una curva.",
-    updated: "2026-09-12",
+    updated: "2026-12-17",
     intro: [
       "Un soporte de móvil mal elegido falla justo en el peor momento: en una curva, un bache o una frenada, que es exactamente cuando más necesitas que el GPS o el manos libres se queden donde los has puesto. El precio no es el mejor indicador de fiabilidad aquí: hay soportes baratos con un anclaje muy sólido y soportes caros con ventosas que se despegan con el calor del salpicadero en verano.",
       "Esta guía compara los tipos de anclaje y sujeción disponibles para que elijas según dónde vas a colocarlo en tu coche, no al revés.",
@@ -1022,6 +1035,20 @@ const GUIDES = [
         body: [
           "Un soporte con base rígida y poco margen de holgura en las articulaciones vibra menos con el firme irregular que uno con múltiples piezas móviles mal ajustadas. Si el soporte va en la rejilla de ventilación, revisa que el gancho metálico sea robusto: los ganchos de plástico fino son de los puntos que más se rompen con el uso diario.",
           "Para trayectos con mucho bache o carretera en mal estado, los soportes con doble punto de sujeción (por ejemplo, ventosa más gancho de refuerzo) dan más margen de seguridad que un anclaje único.",
+        ],
+      },
+      {
+        heading: "Lo que dice la ley sobre el móvil y el soporte",
+        body: [
+          "En España no está prohibido llevar el móvil en un soporte; lo que está prohibido es <strong>sujetarlo con la mano</strong> mientras conduces, y se sanciona con 200 euros y 6 puntos del carné. Con el móvil en un soporte puedes usar el navegador, pero programa la ruta antes de arrancar: tocar la pantalla con frecuencia también puede considerarse conducción distraída.",
+          "El soporte no puede reducir tu campo de visión. Evita colocarlo en el centro del parabrisas o donde tape los retrovisores, y nunca sobre la tapa de un airbag: en un accidente, el airbag lanzaría soporte y móvil contra los ocupantes.",
+        ],
+      },
+      {
+        heading: "Calor, invierno y carga inalámbrica",
+        body: [
+          "Dos detalles que nadie cuenta. En invierno, un soporte de rejilla con la calefacción encendida calienta el móvil por detrás durante todo el viaje, lo que castiga la batería; si usas mucho la calefacción, cierra esa rejilla o elige otra posición. En verano, un móvil cargando de forma inalámbrica al sol del parabrisas puede bajar la carga o apagarse por temperatura.",
+          "Si quieres carga inalámbrica, busca un soporte con ventilador o que admita la potencia de tu móvil, y combínalo con un cargador de mechero que dé suficiente potencia. Si no, un cable corto suele ser más eficiente y calienta menos.",
         ],
       },
     ],
@@ -1182,7 +1209,7 @@ const GUIDES = [
     img: "/assets/img/guias/purificadores-y-ambientadores-de-coche.webp",
     title: "Cómo elegir un purificador o ambientador para el coche",
     dek: "De los ambientadores clásicos a los generadores de ozono: qué hace cada tipo y cuál conviene según el problema que quieras resolver.",
-    updated: "2026-09-11",
+    updated: "2026-12-17",
     intro: [
       "\"Purificador\" y \"ambientador\" se usan a veces como si fueran lo mismo, pero resuelven problemas distintos: un ambientador añade un olor agradable que tapa (no elimina) los malos olores, mientras que un purificador o un generador de ozono intenta neutralizar de verdad la causa (humedad, humo, bacterias). Elegir mal el tipo de producto para el problema que tienes es la razón más habitual de quedar decepcionado con la compra.",
       "Esta guía separa los distintos tipos disponibles y cuándo tiene sentido cada uno, sin recomendar una fragancia concreta: eso es puramente una cuestión de gusto personal.",
@@ -1214,6 +1241,20 @@ const GUIDES = [
         body: [
           "Las bolsas de carbón activado o los productos a base de gránulos no añaden ningún olor ni usan electricidad: absorben la humedad y ciertos compuestos causantes de mal olor de forma pasiva y continua, sin mantenimiento más allá de recargarlos o cambiarlos cada pocos meses según indique el fabricante.",
           "Funcionan bien como complemento constante junto a una limpieza periódica del coche, pero su efecto es gradual y no inmediato como el de un generador de ozono o un ambientador de fragancia fuerte.",
+        ],
+      },
+      {
+        heading: "Antes de comprar nada: busca el origen del olor",
+        body: [
+          "Más de la mitad de los malos olores del coche tienen un origen concreto que ningún ambientador arregla. El más común es el <strong>filtro de habitáculo</strong> (o filtro de polen) saturado: se cambia cada 15.000 km o una vez al año, cuesta poco y suele estar detrás de la guantera. Si el olor aparece sobre todo al encender la ventilación, empieza por ahí.",
+          "Si huele a humedad al poner el aire acondicionado, el problema está en el evaporador, que se queda mojado al apagar el coche. Un truco sencillo: apaga el A/C dos o tres minutos antes de llegar y deja solo la ventilación, para que se seque. Si el olor está en la moqueta, levanta las alfombrillas y comprueba si hay agua por una junta o un desagüe atascado.",
+        ],
+      },
+      {
+        heading: "Qué producto elegir según el problema",
+        body: [
+          "<strong>Olor a tabaco impregnado:</strong> limpieza del techo, los cinturones y la tapicería, cambio del filtro de habitáculo y, si persiste, un tratamiento de ozono puntual con el coche vacío. <strong>Humedad:</strong> bolsas deshumidificadoras de gel de sílice o carbón, que absorben el agua además del olor. <strong>Mascotas:</strong> aspirado frecuente con cepillo de goma para los pelos y carbón activado como mantenimiento. <strong>Solo quieres que huela bien:</strong> ahí sí, un ambientador de rejilla o colgante.",
+          "Si el coche lo usan niños o personas con asma, evita los ambientadores de fragancia intensa y los generadores de ozono con alguien dentro: en esos casos, el carbón activado y la ventilación frecuente son la opción más prudente.",
         ],
       },
     ],
@@ -1766,10 +1807,10 @@ const GUIDES = [
     img: "/assets/img/guias/luces-y-accesorios-de-emergencia-para-coche.webp",
     title: "Cómo elegir luces y accesorios de emergencia para el coche",
     dek: "Baliza V16, triángulos y chaleco: qué es obligatorio hoy en España y qué merece la pena añadir al kit de emergencia.",
-    updated: "2026-09-08",
+    updated: "2026-12-17",
     intro: [
-      "La normativa española de señalización de emergencia en carretera ha cambiado en los últimos años: la baliza luminosa V16 conectada ha pasado a sustituir progresivamente a los triángulos de señalización como elemento obligatorio, aunque conviene revisar siempre la fecha de entrada en vigor vigente y el periodo de transición aplicable en el momento de leer esto. Más allá de lo obligatorio, un kit de emergencia bien pensado marca la diferencia real en una avería o un pinchazo en carretera.",
-      "Esta guía separa qué elementos son señalización de seguridad reconocida y cuáles son accesorios complementarios útiles, sin dar por sentado que las normas no cambiarán: confirma siempre la normativa vigente en el momento de comprar.",
+      "Desde el 1 de enero de 2026, la baliza V16 conectada a la DGT es la única señal de emergencia válida en España: los triángulos ya no sirven para señalizar una avería en carretera. Además de la baliza, un kit bien pensado (chaleco, linterna, arrancador y botiquín) marca la diferencia real en una avería o un pinchazo.",
+      "Esta guía explica cómo comprobar que tu baliza es válida, qué más llevar en el coche y qué accesorios son útiles de verdad y cuáles son prescindibles.",
     ],
     sections: [
       {
@@ -1800,9 +1841,29 @@ const GUIDES = [
           "Si valoras añadir luces de emergencia extra, comprueba siempre que cumplan la normativa de uso en vía pública de tu país: una luz muy potente o de un color no permitido puede ser motivo de sanción en lugar de una ayuda a la seguridad.",
         ],
       },
+      {
+        heading: "Qué cambió el 1 de enero de 2026",
+        body: [
+          "Desde el 1 de enero de 2026, en España los triángulos de preseñalización ya no sirven para señalizar una avería: la única señal válida es la baliza V16 <strong>conectada</strong>, que envía su posición a la plataforma DGT 3.0 cuando la enciendes. Las balizas V16 antiguas sin conexión, las que se vendían antes de 2025, tampoco valen ya aunque sean homologadas.",
+          "La ventaja práctica es que no tienes que bajarte del coche ni caminar por el arcén: abres la ventanilla, la colocas en el techo con su base imantada y la posición de tu coche aparece en los paneles y en los navegadores de otros conductores que se acercan.",
+        ],
+      },
+      {
+        heading: "Cómo saber si una baliza V16 es válida",
+        body: [
+          "Antes de pagar, comprueba tres cosas en la ficha o en la caja: que diga expresamente <strong>conectada a DGT 3.0</strong>, que incluya la conectividad para 12 años en el precio (las válidas la incluyen; si te piden una suscripción aparte, desconfía) y que aparezca su número de certificación. La DGT publica en su web el listado de modelos certificados; buscar ahí la marca y el modelo te lleva un minuto y te evita comprar una que no vale.",
+          "Fíjate también en la alimentación. Las de pilas alcalinas con funda térmica aguantan mejor años guardadas en la guantera y con el calor del verano; las recargables son cómodas, pero se descargan solas y hay que acordarse de cargarlas cada pocos meses. Si eliges una recargable, apúntate una revisión en el calendario.",
+        ],
+      },
+      {
+        heading: "Si viajas por Europa: guarda los triángulos",
+        body: [
+          "Que en España ya no valgan no significa que debas tirarlos. Portugal y Francia, por ejemplo, siguen exigiendo triángulo y chaleco, y la baliza V16 no se reconoce fuera de España. Si cruzas la frontera con el coche, lleva el triángulo en el maletero y la baliza en la guantera: no ocupan casi nada y cubres los dos casos.",
+        ],
+      },
     ],
     checklist: [
-      "Confirma la normativa vigente sobre baliza V16 y triángulos en el momento de comprar",
+      "Baliza V16 conectada a DGT 3.0, que aparezca en el listado de modelos certificados de la DGT",
       "Baliza V16 homologada, con batería cargada y revisada periódicamente",
       "Chaleco reflectante siempre accesible desde el asiento del conductor, no en el maletero",
       "Kit completo con cuerda, martillo y botiquín solo si de verdad los vas a llevar y usar",
@@ -1811,7 +1872,7 @@ const GUIDES = [
     faq: [
       {
         q: "¿La baliza V16 sustituye por completo a los triángulos de señalización?",
-        a: "La normativa en España ha ido avanzando hacia dar prioridad a la baliza V16 conectada frente a los triángulos tradicionales, con un calendario de transición que conviene verificar siempre en el momento de comprar, ya que este tipo de normativa se ha ido actualizando en los últimos años. Llevar ambos elementos no está de más mientras el marco normativo se termina de asentar.",
+        a: "Sí. Desde el 1 de enero de 2026 los triángulos ya no son válidos para señalizar una avería en España y solo cuenta la baliza V16 conectada. Aun así, conviene conservarlos si viajas a países como Portugal o Francia, que siguen exigiéndolos.",
       },
       {
         q: "¿Es obligatorio llevar chaleco reflectante en el coche?",
@@ -2081,13 +2142,20 @@ const ARTICLES = [
     img: "/assets/img/blog/donde-colocar-el-soporte-de-movil-en-el-coche.webp",
     title: "Soporte de móvil para el coche: dónde colocarlo con sentido común",
     dek: "La posición del soporte influye tanto en la seguridad como en si vas a usarlo de verdad o va a acabar en la guantera.",
-    updated: "2026-09-19",
+    updated: "2026-12-17",
     body: [
       "Antes de fijarte en si un <a href='/guias/soportes-de-movil-para-coche.html'>soporte de móvil</a> es magnético, de rejilla de ventilación o de parabrisas, merece la pena pensar en dónde lo vas a colocar, porque la posición condiciona tanto la seguridad como la comodidad de uso mientras conduces.",
       "El criterio de seguridad más básico es que el móvil no debe tapar ninguna zona del parabrisas que reduzca tu campo de visión de la carretera, ni interponerse entre tus ojos y los espejos. En términos generales, la normativa de tráfico española es restrictiva con cualquier elemento que obstruya la visión del conductor, así que conviene informarse de la regulación vigente sobre soportes en el parabrisas antes de fijar uno ahí, y en caso de duda, optar por una posición baja, cerca de la rejilla de ventilación o del salpicadero, donde no interfiere con la visión.",
       "Además de la seguridad, hay un criterio práctico que se suele pasar por alto: la distancia hasta tu mano y hasta tus ojos. Un soporte colocado demasiado lejos o en un ángulo incómodo hace que acabes cogiendo el móvil con la mano para mirarlo de cerca, que es exactamente lo que el soporte debería evitar. La posición ideal permite ver la pantalla con un simple vistazo rápido, sin girar apenas la cabeza ni alejar la vista de la carretera más de un instante.",
       "Si usas el móvil sobre todo para navegación GPS, colocarlo a la altura de la rejilla de ventilación central o algo por debajo suele ser un buen equilibrio: queda dentro del campo de visión periférico sin tapar la carretera directamente. Si lo usas también para llamadas manos libres o música, la orientación y el ángulo de la pantalla hacia el conductor importan más que la altura exacta.",
       "Por último, revisa que el sistema de sujeción (ventosa, pinza o imán) esté pensado para aguantar frenazos bruscos, no solo el peso del móvil en reposo: una ventosa vieja o mal limpiada puede ceder justo en el peor momento, con el móvil cayendo a los pies mientras conduces, que es un riesgo de distracción mayor que no llevar soporte.",
+      "<h2>Las tres posiciones que mejor funcionan</h2>",
+      "<strong>Rejilla central, a la altura del cuadro:</strong> la más equilibrada para navegar. El móvil queda en tu visión periférica y a mano, sin tapar nada. Es la que recomendamos para la mayoría de coches.",
+      "<strong>Parte baja del parabrisas, en la esquina del conductor:</strong> buena para ver el mapa casi sin bajar la vista, siempre que quede por debajo de la línea del capó y no tape ni el retrovisor ni la carretera. Evita el centro del cristal.",
+      "<strong>Salpicadero, junto a la consola central:</strong> útil en coches con rejillas incómodas o redondas. Comprueba que no esté encima de la tapa de un airbag: suele estar marcada con la palabra AIRBAG o SRS.",
+      "<h2>Lo que dice la ley</h2>",
+      "Llevar el móvil en un soporte está permitido; sujetarlo con la mano mientras conduces se sanciona con 200 euros y 6 puntos. Programa la ruta antes de arrancar y, si necesitas cambiarla, para en un sitio seguro. Un soporte bien colocado es lo que te permite no tocar el móvil en todo el viaje.",
+      "Para elegir el modelo según tu coche, la <a href='/guias/soportes-de-movil-para-coche.html'>guía de soportes de móvil</a> compara rejilla, ventosa e imán, y en <a href='/blog/soporte-movil-coche-rejilla-ventosa-o-iman.html'>rejilla, ventosa o imán</a> tienes los pros y contras de cada sistema.",
     ],
   },
   {
